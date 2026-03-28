@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+        
+        <div class="login-card">
+            <h1>Veterinaria</h1>
+            <p>Iniciar sesión en el sistema</p>
+
+            <form id="loginForm">
+
+                <label>Usuario</label>
+                <input type="text" id="usuario" placeholder="Ingrese usuario">
+                <span id="errorUsuario" class="error">Campo obligatorio</span>
+
+                <label>Contraseña</label>
+                <input type="password" id="password" placeholder="Ingrese contraseña">
+                <span id="errorPassword" class="error">Campo obligatorio</span>
+
+                <button type="submit">Ingresar</button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <script src="./js/login.js"></script>
+</body>
+</html>

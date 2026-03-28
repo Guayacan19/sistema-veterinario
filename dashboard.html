@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinario</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>🐾 Sistema Veterinario</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Administración</h3>
+
+            <button onclick="cargarVista('mascotas')">Mascotas</button>
+            <button onclick="cargarVista('propietarios')">Propietarios</button>
+            <button onclick="cargarVista('veterinarios')">Veterinarios</button>
+
+
+             <button onclick="cerrarSesion()" class="logout">Cerrar sesión</button>
+        </aside>
+
+        <!-- CONTENIDO DINÁMICO -->
+        <main class="contenido">
+            <div id="contenido">
+                <h2>Bienvenido</h2>
+                <p>Selecciona una opción del menú</p>
+            </div>
+        </main>
+
+            
+
+    </div>
+
+    
+
+    <!-- JS -->
+    <script src="./js/app.js"></script>
+
+</body>
+
+</html>
